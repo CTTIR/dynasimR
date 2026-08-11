@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: If you use this software, please cite it as below.
+type: software
+title: 'dynasimR: Analysis and visualisation of agent-based and discrete-event simulation output'
+version: 0.1.0
+date-released: '2026-08-11'
+doi: 10.5281/zenodo.21889932
+authors:
+- family-names: Heller
+  given-names: Raban
+repository-code: https://github.com/CTTIR/dynasimR
+license: MIT
