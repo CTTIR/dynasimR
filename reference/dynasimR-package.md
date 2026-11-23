@@ -89,9 +89,9 @@ Useful links:
 ## Author
 
 **Maintainer**: R. Heller <raban.heller@uni-ulm.de>
-()
+() \[copyright holder\]
 
 Authors:
 
 - R. Heller <raban.heller@uni-ulm.de>
- 
+  \[copyright holder\]
