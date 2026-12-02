@@ -68,7 +68,7 @@ sim
 #> • Profile: "Profile_A"
 #> • Summary rows: 200
 #> • Entity events: 16000
-#> • Loaded: "2026-12-02 08:34"
+#> • Loaded: "2026-12-02 09:33"
 #> • Path: /home/runner/work/_temp/Library/dynasimR/extdata
 sim_sub <- read_simulation(example_dir,
                            scenarios = c("A-S00", "A-S07", "A-S08"),

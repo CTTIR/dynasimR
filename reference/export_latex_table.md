@@ -70,7 +70,7 @@ if (requireNamespace("xtable", quietly = TRUE)) {
   cat(readLines(out), sep = "\n")
   unlink(out)
 }
-#> ✔ LaTeX table: /tmp/RtmpABfXZp/file193861702559.tex
+#> ✔ LaTeX table: /tmp/Rtmpor3rZz/file19fd66d2a41d.tex
 #> \begin{table}[ht]
 #> \centering
 #> \begin{tabular}{lrrrr}
